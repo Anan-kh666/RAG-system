@@ -25,5 +25,4 @@ def setup_persistent_index():
         print(f"Found existing database with {chroma_collection.count()} chunks.")
         index = VectorStoreIndex.from_vector_store(vector_store=vector_store)
 
-    # 🚨 CHANGED: We now return the raw index so the API can add files to it
     return index
