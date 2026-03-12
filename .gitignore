@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Mac System Files
+.DS_Store
+
+# Databases & Large Files
+chroma_db/
+data/*.pdf
