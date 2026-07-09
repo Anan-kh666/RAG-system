@@ -1,5 +1,17 @@
+# Core RAG pipeline
 llama-index-core
 llama-index-readers-file
 llama-index-embeddings-huggingface
 llama-index-llms-ollama
+llama-index-vector-stores-chroma
+chromadb
 sentence-transformers
+
+# Backend
+fastapi
+uvicorn
+python-multipart
+
+# Frontend
+streamlit
+requests
